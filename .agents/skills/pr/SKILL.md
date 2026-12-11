@@ -32,6 +32,10 @@ Use this template for writing the PR body:
 <optional: potential ramifications of merge>
 ```
 
+## Repository target
+
+When opening a PR, use the `origin` remote as the target repository. If `origin` is a fork and `upstream` is the canonical repository, create the PR within `origin` and use the appropriate base branch on `origin`. Use `upstream` only when the user explicitly requests it.
+
 ## Sections
 
 Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
